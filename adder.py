@@ -9,9 +9,8 @@ from telethon.sync import TelegramClient
 import os
 from dotenv import load_dotenv
 
-# Load from parent directory for local testing
-dotenv_path = os.path.join(os.path.dirname(__file__), '..', '.env')
-load_dotenv(dotenv_path=dotenv_path)
+# Load environment variables from local .env
+load_dotenv()
 from telethon.tl.functions.channels import InviteToChannelRequest
 from telethon.errors.rpcerrorlist import (
     PeerFloodError,
