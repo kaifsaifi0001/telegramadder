@@ -1,0 +1,10 @@
+{
+    "api_id": 21432714,
+    "api_hash": "5fdd2d377ac861957420e3668bb56dd4",
+    "target_group": "freesignalsquotexmm",
+    "data_file": "data.json",
+    "delay_min": 60,
+    "delay_max": 120,
+    "batch_size_per_account": 1,
+    "pause_on_flood_minutes": 1440
+}
